@@ -1,0 +1,13 @@
+numpy==1.26
+spacy
+gensim
+scikit-learn
+ipykernel
+sumy
+faiss-cpu
+flair
+spacy-streamlit
+watchdog
+glirel
+loguru
+spacy-layout
